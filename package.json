@@ -15,7 +15,7 @@
     "test:coverage": "bun test --coverage"
   },
   "dependencies": {
-    "@anthropic-ai/sdk": "^0.76.0",
+    "@anthropic-ai/sdk": "^0.78.0",
     "@commander-js/extra-typings": "^14.0.0",
     "@inkjs/ui": "^2.0.0",
     "commander": "^14.0.3",
